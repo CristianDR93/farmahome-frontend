@@ -2,12 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/auth_provider.dart';
 import 'providers/receta_provider.dart';
+import 'providers/inventario_provider.dart';
 import 'services/api_service.dart';
 import 'services/notification_service.dart';
 import 'screens/auth/login_screen.dart';
 import 'screens/auth/register_screen.dart';
 import 'screens/recetas/receta_form_screen.dart';
 import 'screens/recetas/receta_detail_screen.dart';
+import 'screens/inventario/inventario_form_screen.dart';
+import 'screens/inventario/inventario_detail_screen.dart';
 
 final navigatorKey = GlobalKey<NavigatorState>();
 
@@ -35,6 +38,7 @@ class FarmaHomeApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => AuthProvider()),
         ChangeNotifierProvider(create: (_) => RecetaProvider()),
+        ChangeNotifierProvider(create: (_) => InventarioProvider()),
       ],
       child: MaterialApp(
         title: 'FarmaHome',
@@ -72,6 +76,8 @@ class FarmaHomeApp extends StatelessWidget {
           '/register': (_) => const RegisterScreen(),
           '/receta-form': (_) => const RecetaFormScreen(),
           '/receta-detail': (_) => const RecetaDetailScreen(),
+          '/inventario-form': (_) => const InventarioFormScreen(),
+          '/inventario-detail': (_) => const InventarioDetailScreen(),
         },
       ),
     );
