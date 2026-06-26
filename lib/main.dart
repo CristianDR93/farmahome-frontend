@@ -11,6 +11,7 @@ import 'screens/recetas/receta_form_screen.dart';
 import 'screens/recetas/receta_detail_screen.dart';
 import 'screens/inventario/inventario_form_screen.dart';
 import 'screens/inventario/inventario_detail_screen.dart';
+import 'screens/medicamento/medicamento_search_screen.dart';
 
 final navigatorKey = GlobalKey<NavigatorState>();
 
@@ -78,6 +79,7 @@ class FarmaHomeApp extends StatelessWidget {
           '/receta-detail': (_) => const RecetaDetailScreen(),
           '/inventario-form': (_) => const InventarioFormScreen(),
           '/inventario-detail': (_) => const InventarioDetailScreen(),
+          '/medicamento-search': (_) => const MedicamentoSearchScreen(),
         },
       ),
     );
